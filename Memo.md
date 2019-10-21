@@ -1,0 +1,1 @@
+set GOPROXY=https://proxy.golang.org,direct
